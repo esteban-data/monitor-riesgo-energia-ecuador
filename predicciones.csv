@@ -65,4 +65,5 @@ fecha_objetivo,cota_predicha,demanda_predicha,cota_real,demanda_real,error_cota,
 2026-11-30,2115.66,4841.8,2115.513,5107.0,-0.15,265.2,⚠️ Posible lluvia detectada (caudal pronosticado: 6.489999771118164 m³/s)
 2026-12-01,2115.17,5237.3,,,,,⚠️ Posible lluvia detectada (caudal pronosticado: 7.900000095367432 m³/s)
 2026-12-03,2116.2,5016.2,2116.801,5199.1,0.6,182.9,⚠️ Posible lluvia detectada (caudal pronosticado: 11.760000228881836 m³/s)
-2026-12-04,2116.83,5148.3,,,,,⚠️ Posible lluvia detectada (caudal pronosticado: 9.149999618530273 m³/s)
+2026-12-04,2116.83,5148.3,2117.545,5095.2,0.72,-53.1,⚠️ Posible lluvia detectada (caudal pronosticado: 9.149999618530273 m³/s)
+2026-12-05,2117.86,5072.4,,,,,
